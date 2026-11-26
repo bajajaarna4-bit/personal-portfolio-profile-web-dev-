@@ -1,0 +1,349 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+@keyframes colorShift {
+    0% {
+        color: #ff6b4a;
+    }
+    50% {
+        color: #0750ad;
+    }
+    100% {
+        color: #ff6b4a;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(1rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header {
+    background-color: #0750ad;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.45rem 0.85rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+nav a:hover {
+    background-color: #003b85;
+    transform: translateY(-0.1rem);
+}
+
+section {
+    padding: 2.5rem 5%;
+    border-bottom: 0.06rem solid #ccc;
+    animation: fadeIn 0.7s ease both;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin: 0 0 1.25rem;
+    text-transform: capitalize;
+}
+
+p {
+    line-height: 1.6;
+}
+
+#home {
+    min-height: 55vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.hero-text {
+    max-width: 34rem;
+}
+
+.greeting {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+    color: #555;
+}
+
+#home h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.8rem;
+}
+
+.role-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    animation: colorShift 3s infinite;
+}
+
+.hero-image img {
+    width: 45vw;
+    max-width: 13rem;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0.25rem 0.65rem #bbb;
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.04);
+}
+
+#about p {
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    max-width: 58rem;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: white;
+    border: 0.06rem solid #0750ad;
+    border-radius: 0.45rem;
+    padding: 1.1rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.35rem 0.85rem rgba(0, 0, 0, 0.12);
+}
+
+.skill-card h3 {
+    margin: 0 0 0.3rem;
+    font-size: 1.05rem;
+    color: #0750ad;
+}
+
+.skill-card p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+#projects ul {
+    list-style: none;
+    padding: 0;
+    max-width: 58rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+#projects li {
+    background-color: white;
+    border: 0.06rem solid #ddd;
+    border-radius: 0.45rem;
+    padding: 1.1rem;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+#projects li:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.35rem 0.85rem rgba(0, 0, 0, 0.12);
+    border-color: #0750ad;
+}
+
+#projects h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+}
+
+#projects p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+form {
+    width: 90%;
+    max-width: 32rem;
+    margin: 0 auto;
+    border: 0.06rem solid #0750ad;
+    border-radius: 0.4rem;
+    background-color: white;
+}
+
+form div {
+    padding: 0.75rem;
+    border-bottom: 0.06rem solid #0750ad;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    font-family: inherit;
+    font-size: 0.9rem;
+    border: 0.06rem solid #bbb;
+    border-radius: 0.25rem;
+}
+
+button {
+    background-color: #0750ad;
+    color: white;
+    border: none;
+    border-radius: 0.25rem;
+    padding: 0.6rem 1.8rem;
+    margin: 0.85rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+    background-color: #003b85;
+    transform: translateY(-0.1rem);
+}
+
+footer {
+    background-color: #0750ad;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+a[href="#main-content"] {
+    position: fixed;
+    bottom: 0.75rem;
+    right: 1rem;
+    background-color: #0750ad;
+    color: white;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+a[href="#main-content"]:hover {
+    background-color: #003b85;
+    transform: translateY(-0.1rem);
+}
+
+@media (min-width: 37.5rem) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #projects ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 56.25rem) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    #home {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 3.5rem 10%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #projects ul {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
